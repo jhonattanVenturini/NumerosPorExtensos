@@ -1,6 +1,7 @@
 
 package br.com.senai.s042.stubclasses;
 
+import java.math.BigInteger;
 import java.net.MalformedURLException;
 import java.net.URL;
 import javax.xml.namespace.QName;
